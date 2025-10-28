@@ -15,9 +15,9 @@
   "homepage": "https://github.com/Solvit-Africa-Training-Center/aguka_backend#readme",
   "scripts": {
     "test": "npm run db:migrate:undo:all  && npm run db:migrate && npm run db:seed && jest --detectOpenHandles",
-    "dev": "nodemon src/index.ts",
-    "build": "npm run db:migrate && npm run db:seed && tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && nodemon src/index.ts",
+    "build": "node init && npm run db:migrate && npm run db:seed && tsc",
+    "start": "node init && node dist/index.js",
     "pm2:start": "pm2 start ecosystem.config.js --env production",
     "pm2:reload": "pm2 reload ecosystem.config.js --env production",
     "pm2:logs": "pm2 logs aguka-backend",
